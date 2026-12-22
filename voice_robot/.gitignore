@@ -1,0 +1,5 @@
+.venv/
+models/
+media/
+espeak.wav
+__pycache__/
